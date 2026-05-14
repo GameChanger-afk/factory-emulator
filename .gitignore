@@ -1,0 +1,50 @@
+# Java compiled files
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.asc
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+.gradletasknamecache
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+*.ipr
+
+# Compiled output
+bin/
+out/
+
+# Log files
+*.log
+factory.log
+
+# Build artifacts
+dist/
+output/
+
+# Environment
+.env
+.env.local
+
+# Operating system
+.DS_Store
+Thumbs.db
